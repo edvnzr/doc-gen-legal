@@ -12,18 +12,20 @@ th,td{border:1px solid var(--line);padding:8px;text-align:left;vertical-align:to
 header{display:flex;align-items:center;gap:12px;margin-bottom:8px}header img{width:44px;height:44px;border-radius:10px}
 </style></head>
 <body><main><header><img src="icon.png" alt=""><strong>Doc Gen</strong></header><h1>Privacy policy</h1>
-<p><em>Last updated: 27 November 2026</em></p>
+<p><em>Last updated: 28 November 2026</em></p>
 <p>Leon Digital ("we", "us") makes <strong>Doc Gen</strong>, an app for creating
 quotations, invoices, receipts, credit notes, debit notes and refund notes.
 This policy explains how Doc Gen handles your information and how you can
 contact us about it.</p>
 <h2>Your business records stay on your device</h2>
 <p>Your business profile, customer records, documents, payment records, and
-generated PDFs are stored on your device. We do not receive, see or store
-them.</p>
+generated PDFs are stored on your device. Unless you use the optional cloud
+features of Doc Gen Pro (see below), we do not receive, see or store them.</p>
 <p>They leave your device only when you choose:</p>
 <ul>
 <li><strong>Sharing or printing</strong> a PDF hands it to the app or printer you pick.</li>
+<li><strong>Cloud backup and sync</strong> (Doc Gen Pro only, if you turn them on): see
+  "Doc Gen Pro" below.</li>
 <li><strong>Backups</strong> are files you save or share yourself (for example to your
   Downloads folder, Google Drive or email). Backups are not encrypted, so
   keep them somewhere private.</li>
@@ -41,6 +43,31 @@ by email, we store your <strong>email address</strong> and an <strong>account ID
 recognise your account. This is handled by Supabase, our backend provider,
 in its Singapore region, and by Google if you use Google sign-in.</p>
 <p>We do not sell your personal data.</p>
+<h2>Doc Gen Pro: cloud backup and sync</h2>
+<p>Doc Gen Pro is an optional subscription. It needs a Doc Gen account. With it
+you can turn on two features, both on by default once you subscribe and can
+be switched off in Settings → Backup &amp; restore:</p>
+<ul>
+<li><strong>Cloud backup</strong> keeps one backup file of your business data in your
+  account: business profiles, customers, documents with their line items,
+  payments, saved items, numbering settings, Design Studio designs, and the
+  issued PDFs, logos, signatures, stamps and payment QR images.</li>
+<li><strong>Sync between phones</strong> copies the same records, and the logo, signature,
+  stamp, payment QR and other images used in your documents, through your
+  account so your other phones signed in to the same account show them.
+  Issued PDFs are not copied; each phone prints them again from the record.
+  Phones signed in to your account are recognised by a random installation
+  identifier, which is how we count them and keep document numbers from
+  repeating.</li>
+</ul>
+<p>This data is stored by Supabase in its Singapore region, in space that only
+your account can read, and is sent over HTTPS. We do not read it, share it,
+sell it or use it for ads or analytics; we can technically access it as the
+operator of the service. It is used only to provide backup and sync to you.</p>
+<p><strong>When Pro ends.</strong> Backup and sync pause. Your backup and synced data are
+kept for 30 days after your subscription ends so you can resubscribe or
+download your backup, and then deleted automatically. You can delete it
+sooner by deleting your account.</p>
 <h2>Deleting your account</h2>
 <ul>
 <li><strong>In the app:</strong> open the menu → <strong>Account</strong> → <strong>Delete account</strong>, type
@@ -52,9 +79,12 @@ in its Singapore region, and by Google if you use Google sign-in.</p>
   delete the account within 30 days and reply to confirm.</li>
 </ul>
 <p>In the app and on the web, your account and its associated data are deleted
-immediately and cannot be recovered.</p>
+immediately and cannot be recovered. That includes your cloud backup, synced
+records, synced images, the list of your phones and the record of your
+purchases.</p>
 <p>Deleting your account does not delete the business records on your device;
-uninstalling the app does (backups you saved elsewhere are not affected).</p>
+uninstalling the app does (backups you saved elsewhere are not affected, and
+neither are copies already on your other phones).</p>
 <h2>Feedback</h2>
 <p>If you send feedback from the app or from leondigital.fyi, we receive your
 message, the name and email address you choose to give (both optional),
@@ -78,13 +108,16 @@ your phone from your own invoices. They are created on the device; nothing
 about them is sent to us.</p>
 <p>Closed-testing builds of the app also schedule a daily "time to check in"
 notification for testers. Public releases do not.</p>
-<h2>Purchases</h2>
-<p>Remove Ads and the Premium Designs pack are one-time purchases through
-Google Play, and buying needs a Doc Gen account. Google handles the
+<h2>Purchases and subscription</h2>
+<p>Remove Ads and the Premium Designs pack are one-time purchases, and Doc Gen
+Pro is a monthly or yearly subscription, all through Google Play. Buying
+needs a Doc Gen account. A subscription renews until you cancel it under
+Subscriptions in Google Play, where you also manage payment and refunds. Google handles the
 payment; we never see your card or payment details. So that a purchase
 belongs to your account and follows it to any phone, we check it with
 Google and store, with your account ID: which product you bought, Google's
-order number and purchase token, and the purchase date. This is deleted
+order number and purchase token, the purchase date and, for a subscription,
+when it renews or ends. This is deleted
 with your account. Your device also remembers your purchases so they work
 offline.</p>
 <h2>Ads</h2>
@@ -115,11 +148,13 @@ personal information:</p>
 withdraw your consent, by contacting us at the address below.</p>
 <h2>Security</h2>
 <p>Data sent to our backend is encrypted in transit (HTTPS). Access to account
-data is restricted so each account can only read its own records.</p>
+data is restricted so each account can only read its own records, including
+cloud backups and synced data, and writing them requires an active Pro
+subscription.</p>
 <h2>Third-party services</h2>
 <ul>
-<li>Supabase (accounts): <a href="https://supabase.com/privacy">https://supabase.com/privacy</a></li>
-<li>Google (Google sign-in and AdMob ads): <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li>
+<li>Supabase (accounts, and Pro cloud backup and sync): <a href="https://supabase.com/privacy">https://supabase.com/privacy</a></li>
+<li>Google (Google sign-in, AdMob ads and Google Play billing): <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li>
 <li>Sentry (crash reports): <a href="https://sentry.io/privacy/">https://sentry.io/privacy/</a></li>
 <li>Resend (feedback emails): <a href="https://resend.com/legal/privacy-policy">https://resend.com/legal/privacy-policy</a></li>
 </ul>
